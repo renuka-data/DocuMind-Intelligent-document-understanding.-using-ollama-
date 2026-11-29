@@ -1,17 +1,11 @@
 # DocuMind-Intelligent-document-understanding.
 # 🤖 Chat with PDF Using Ollama, LangChain & FAISS
 
-A locally running **Retrieval-Augmented Generation (RAG)** application that allows users to upload PDF documents and ask questions about their contents using natural language.
-
-The application uses **Ollama** to run local language and embedding models, **LangChain** to manage the RAG pipeline, and **FAISS** for semantic similarity-based document retrieval.
+A locally running **Retrieval-Augmented Generation (RAG)** application that allows users to upload PDF documents and ask questions about their contents using natural language. The application uses **Ollama** to run local language and embedding models, **LangChain** to manage the RAG pipeline, and **FAISS** for semantic similarity-based document retrieval.
 
 ## 📌 Project Overview
 
-This project enables users to interact with PDF documents through a conversational interface.
-
-Instead of manually searching through lengthy PDF documents, users can upload a PDF and ask questions. The application retrieves relevant text passages from the document and uses a Large Language Model (LLM) to generate answers based on the retrieved information.
-
-The application uses semantic search rather than traditional keyword-based search.
+This project enables users to interact with PDF documents through a conversational interface. Instead of manually searching through lengthy PDF documents, users can upload a PDF and ask questions. The application retrieves relevant text passages from the document and uses a Large Language Model (LLM) to generate answers based on the retrieved information. The application uses semantic search rather than traditional keyword-based search.
 
 ## ✨ Features
 
